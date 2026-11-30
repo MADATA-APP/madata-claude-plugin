@@ -1,5 +1,5 @@
 ---
-description: Relance des impayés : qui doit quoi, depuis quand, et quoi envoyer
+description: "Relance des impayés : qui doit quoi, depuis quand, et quoi envoyer"
 ---
 
 Liste les factures impayées de mon espace Madata et prépare la relance.

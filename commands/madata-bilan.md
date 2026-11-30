@@ -1,5 +1,5 @@
 ---
-description: Bilan d'activité de l'espace Madata (chiffre d'affaires, marge, encaissements, impayés)
+description: "Bilan d'activité de l'espace Madata (chiffre d'affaires, marge, encaissements, impayés)"
 ---
 
 Fais le point sur l'activité de mon espace Madata.
