@@ -1,0 +1,26 @@
+{
+  "name": "madata",
+  "version": "1.0.0",
+  "description": "Travaillez dans votre espace Madata depuis Claude : ventes, factures, clients, stock, comptabilité SYSCOHADA, caisse, projets, RH et paie. Le serveur MCP de Madata est publié en mode code : six outils au lieu de deux cent cinquante.",
+  "mcpServers": "./.mcp.json",
+  "author": {
+    "name": "Madata",
+    "email": "contact@madata.africa",
+    "url": "https://madata.africa"
+  },
+  "homepage": "https://madata.africa",
+  "privacyPolicyUrl": "https://madata.africa/politique-de-confidentialite",
+  "documentationUrl": "https://developer.madata.africa/mcp-clients.html",
+  "license": "proprietary",
+  "keywords": [
+    "madata",
+    "erp",
+    "mcp",
+    "comptabilite",
+    "syscohada",
+    "facturation",
+    "stock",
+    "paie",
+    "afrique"
+  ]
+}

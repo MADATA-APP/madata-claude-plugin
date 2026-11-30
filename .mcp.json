@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "madata": {
+      "type": "http",
+      "url": "https://mcp.madata.africa/mcp",
+      "headers": {
+        "X-Madata-Mcp-Client": "claude"
+      }
+    }
+  }
+}
