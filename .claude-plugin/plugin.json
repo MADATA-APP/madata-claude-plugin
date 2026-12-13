@@ -1,7 +1,8 @@
 {
   "name": "madata",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Travaillez dans votre espace Madata depuis Claude : ventes, factures, clients, stock, comptabilité SYSCOHADA, caisse, projets, RH et paie. Le serveur Madata est publié en mode code : six outils au lieu de deux cent cinquante.",
+  "icon": "./icon.png",
   "author": {
     "name": "Madata",
     "url": "https://madata.africa"
