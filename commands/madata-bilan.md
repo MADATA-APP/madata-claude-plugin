@@ -4,10 +4,10 @@ description: "Bilan d'activité de l'espace Madata (chiffre d'affaires, marge, e
 
 Fais le point sur l'activité de mon espace Madata.
 
-Période : $ARGUMENTS (sans précision, le mois en cours, comparé au mois
-précédent).
+Période : celle que je donne après la commande (sans précision, le mois en
+cours, comparé au mois précédent).
 
-Passe par le serveur MCP madata en mode code : `search_tools` pour trouver les
+Passe par le serveur Madata en mode code : `search_tools` pour trouver les
 outils de chiffres clés, de ventes et de factures, `get_tool_api` pour leurs
 schémas, puis un **seul** `run_plan` plutôt qu'une série de lectures.
 

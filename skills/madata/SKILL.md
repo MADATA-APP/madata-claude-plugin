@@ -42,18 +42,16 @@ le serveur. Tout le reste passe par `call_tool` ou `run_plan`.
 
 ## run_plan
 
-Chaque étape est `{"id", "tool", "args"}`. Un argument peut reprendre une étape
-précédente : `{"$pluck": {"from": "s1", "path": "invoices", "field": "partner_id"}}`
-pour la liste des valeurs d'un champ, `{"$from": "s1", "path": "total"}` pour
-une valeur simple. `output` met en forme : `{"from", "path", "where", "sort",
-"limit", "fields", "aggregate"}`.
+Chaque étape porte un identifiant, le nom d'un outil et ses arguments. Un
+argument peut reprendre le résultat d'une étape précédente (une valeur, ou la
+liste des valeurs d'un champ), et une sortie finale peut filtrer, trier,
+limiter et agréger. Lis le schéma exact de `run_plan` avec `get_tool_api` avant
+le premier plan : le vocabulaire est **fermé** et vérifié avant que la première
+étape ne soit jouée.
 
-Vocabulaire **fermé**, vérifié avant que la première étape ne soit jouée :
-
-- opérateurs : `=` `!=` `>` `>=` `<` `<=` `in` `not in` `contains`
-  `startswith` `empty` `not empty` ;
-- agrégats : `sum` `avg` `min` `max` `count` ;
-- références : `$from` et `$pluck`, rien d'autre.
+- opérateurs : égal, différent, comparaisons, appartenance à une liste,
+  contient, commence par, vide, non vide ;
+- agrégats : somme, moyenne, minimum, maximum, compte.
 
 Huit étapes au maximum, 25 secondes de budget, 500 lignes conservées d'une
 étape pour la suivante. Les étapes d'**écriture sont refusées** : une écriture
@@ -74,8 +72,8 @@ plan : repose la question avec `company_name`.
 ## Ce qui n'est pas dans les outils
 
 Logo, utilisateurs, droits, abonnement, points de vente, applications : ils se
-règlent dans le **portail Madata** (<https://madata.africa/portail> → Mon
-entreprise, Utilisateurs, Marketplace, Abonnements). Une question d'usage
+règlent dans le **portail Madata** (rubriques Mon entreprise, Utilisateurs,
+Marketplace, Abonnements). Une question d'usage
 (« où se trouve », « je ne trouve pas l'application ») n'est ni un bug ni une
 suggestion : explique la marche à suivre, et vérifie l'accès avec l'outil
 `check_app_access` (par `call_tool`). Un geste d'écran sans outil dédié :
@@ -86,5 +84,5 @@ suggestion : explique la marche à suivre, et vérifie l'accès avec l'outil
 Un espace, une connexion : les outils agissent dans l'espace où l'utilisateur
 s'est authentifié, avec ses propres droits. Chaque appel est inscrit au journal
 d'audit de l'espace, et la connexion se révoque depuis le portail. Si le
-serveur répond une erreur d'autorisation, c'est la connexion MCP qu'il faut
-rétablir (`/mcp` dans Claude Code), pas la demande qu'il faut reformuler.
+serveur répond une erreur d'autorisation, c'est la connexion à Madata qu'il
+faut rétablir, pas la demande qu'il faut reformuler.

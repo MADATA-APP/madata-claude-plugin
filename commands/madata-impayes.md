@@ -4,9 +4,10 @@ description: "Relance des impayés : qui doit quoi, depuis quand, et quoi envoye
 
 Liste les factures impayées de mon espace Madata et prépare la relance.
 
-Filtre : $ARGUMENTS (sans précision, tous les clients, les retards d'abord).
+Filtre : celui que je donne après la commande (sans précision, tous les
+clients, les retards d'abord).
 
-Passe par le serveur MCP madata en mode code (`search_tools` → `get_tool_api` →
+Passe par le serveur Madata en mode code (`search_tools` → `get_tool_api` →
 `run_plan`) et rends un tableau : client, numéro de facture, montant, échéance,
 retard en jours, dernier contact si l'outil le donne.
 

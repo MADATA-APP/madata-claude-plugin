@@ -1,10 +1,8 @@
 {
-  "$schema": "https://code.claude.com/schemas/marketplace.json",
   "name": "madata",
-  "description": "Le connecteur Madata pour Claude : serveur MCP de l'espace en mode code, savoir-faire d'appel et commandes de suivi.",
+  "description": "Le connecteur Madata pour Claude : serveur de l'espace en mode code, savoir-faire d'appel et commandes de suivi.",
   "owner": {
     "name": "Madata",
-    "email": "contact@madata.africa",
     "url": "https://madata.africa"
   },
   "plugins": [
@@ -14,12 +12,19 @@
       "description": "Travaillez dans votre espace Madata depuis Claude : ventes, factures, clients, stock, comptabilité SYSCOHADA, caisse, projets, RH et paie.",
       "author": {
         "name": "Madata",
-        "email": "contact@madata.africa",
         "url": "https://madata.africa"
       },
       "homepage": "https://madata.africa",
       "license": "proprietary",
-      "keywords": ["madata", "erp", "mcp", "syscohada", "facturation", "stock", "paie"]
+      "keywords": [
+        "madata",
+        "erp",
+        "mcp",
+        "syscohada",
+        "facturation",
+        "stock",
+        "paie"
+      ]
     }
   ]
 }
